@@ -14,6 +14,8 @@ and why.
 
 Please don't open issues on GitHub, because we can't answer them.
 
+Found a security hole? Write to security@flokicoin.org, never here.
+
 Have an idea for something new? Send it as a [FEP](https://github.com/flokiorg/feps#the-fep-process). Our community is on
 Nostr, and [the way in opens soon](https://docs.flokicoin.org/join).
 
