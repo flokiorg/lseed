@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Propose a change
-    url: https://github.com/flokiorg/lseed/blob/main/CONTRIBUTING.md
+    url: https://github.com/flokiorg/lseed/blob/master/CONTRIBUTING.md
     about: Send it as a pull request. Each one gets an answer within three days. We can't answer issues.
   - name: Join us
     url: https://docs.flokicoin.org/join
